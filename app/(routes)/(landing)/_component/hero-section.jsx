@@ -84,7 +84,7 @@ const HeroSection = ({ live }) => {
   {/* 12–14 Jan 2026 */}
 </p>
 <p>
-  <span className="text-md md:text-2xl">Registeration starts soon!</span>
+  <span className="text-md md:text-2xl">Registration starts soon!</span>
 </p>
             {live ? (
               <div>

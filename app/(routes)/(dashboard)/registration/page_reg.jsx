@@ -268,27 +268,6 @@ const RegistrationForm = () => {
             <CardDescription />
           </CardHeader>
           <CardContent className="grid gap-4 lg:gap-2 lg:grid-cols-2">
-            <div className="flex items-center justify-between space-x-4">
-              <div className="flex items-center space-x-4">
-                <Avatar>
-                  <AvatarImage src="avatar_02.png" />
-                  <AvatarFallback>KG</AvatarFallback>
-                </Avatar>
-                <div>
-                  <p className="text-sm font-medium leading-none">
-                    Reshav Kumar Tiwari
-                  </p>
-                  <a
-                    href="https://wa.me/917909023293?text=Hello!%20I%20have%20some%20Query%20related%20to%20Registration."
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="text-sm text-blue-800"
-                  >
-                    +917002801036
-                  </a>
-                </div>
-              </div>
-            </div>
              <div className="flex items-center justify-between space-x-4">
               <div className="flex items-center space-x-4">
                 <Avatar>
@@ -297,7 +276,7 @@ const RegistrationForm = () => {
                 </Avatar>
                 <div>
                   <p className="text-sm font-medium leading-none">
-                    Alok Raj
+                    Nilesh Thakur
                   </p>
                   <a
                     href="https://wa.me/917250338513?text=Hello!%20I%20have%20some%20Query%20related%20to%20Registration."
@@ -305,7 +284,7 @@ const RegistrationForm = () => {
                     rel="noopener noreferrer"
                     className="text-sm text-blue-800"
                   >
-                    +917250338513
+                    +918092573121
                   </a>
                 </div>
               </div>
@@ -318,15 +297,15 @@ const RegistrationForm = () => {
                 </Avatar>
                 <div className="gap-1">
                   <p className="text-sm font-medium leading-none">
-                    Shambhu Kumar
+                    Madhav Kumar
                   </p>
                   <a
-                    href="https://wa.me/917070407423?text=Hello!%20I%20have%20some%20Query%20related%20to%20Registration."
+                    href="https://wa.me/917856983782?text=Hello!%20I%20have%20some%20Query%20related%20to%20Registration."
                     target="_blank"
                     rel="noopener noreferrer"
                     className="text-sm text-blue-800"
                   >
-                    +917070407423
+                    +917856983782
                   </a>
                 </div>
               </div>
@@ -339,15 +318,15 @@ const RegistrationForm = () => {
                 </Avatar>
                 <div>
                   <p className="text-sm font-medium leading-none">
-                    Rishav Anand
+                    Shivam Kumar Singh
                   </p>
                   <a
-                    href="https://wa.me/917909023293?text=Hello!%20I%20have%20some%20Query%20related%20to%20Registration."
+                    href="https://wa.me/918271733575?text=Hello!%20I%20have%20some%20Query%20related%20to%20Registration."
                     target="_blank"
                     rel="noopener noreferrer"
                     className="text-sm text-blue-800"
                   >
-                    +917909023293
+                    +918271733575
                   </a>
                 </div>
               </div>

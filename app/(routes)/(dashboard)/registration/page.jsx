@@ -54,6 +54,7 @@ import {
   PopoverTrigger,
 } from "@/components/ui/popover";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
+import ParticipationFeeBanner from "@/components/participation-fee-banner";
 
 import {
   colleges,
@@ -244,10 +245,10 @@ const RegistrationForm = () => {
 
   return (
     <React.Fragment>
-      <div className="w-full p-2 mb-2 text-white text-center bg-blue-950">
+      {/* <div className="w-full p-2 mb-2 text-white text-center bg-blue-950">
         <span className="text-yellow-200">Registration deadline</span>: January
         8, 2026, by 11:59 PM
-      </div>
+      </div> */}
       <div className="text-center mb-4 text-border flex-col">
         <h1
           className="font-bold text-[3rem] text-border-white"
@@ -271,70 +272,7 @@ const RegistrationForm = () => {
             </Button>
           </CardContent>
         </Card>
-        <Card>
-          <CardHeader>Participation Fees</CardHeader>
-          <CardContent>
-                       <table 
-  border="1" 
-  cellPadding="4" 
-  cellSpacing="0" 
-  style={{ borderCollapse: 'collapse', width: '100%',marginTop: '20px' }}
->
-    <thead>
-        <tr style={{ backgroundColor: '#f2f2f2' }}>
-            <th>College Category</th>
-            <th>Fee (&#8377;)</th>
-            <th>Technical Limit</th>
-            <th>Cultural Limit</th>
-            <th>Notes</th>
-        </tr>
-    </thead>
-    <tbody>
-        {/* Katihar Engineering College Rows */}
-        <tr>
-            <td rowSpan="3">Katihar Engineering College</td>
-            <td>249</td>
-            <td>2</td>
-            <td>2</td>
-            <td>-</td>
-        </tr>
-        <tr>
-            <td>329</td>
-            <td>4</td>
-            <td>3</td>
-            <td>-</td>
-        </tr>
-        <tr>
-            <td>449</td>
-            <td>6</td>
-            <td>5</td>
-            <td>-</td>
-        </tr>
-
-        {/* Other Colleges Rows */}
-        <tr>
-            <td rowSpan="3">Other Colleges</td>
-            <td>149</td>
-            <td>1</td>
-            <td>1</td>
-            <td>Max 1 Total (Tech OR Cultural)</td>
-        </tr>
-        <tr>
-            <td>399</td>
-            <td>4</td>
-            <td>3</td>
-            <td>-</td>
-        </tr>
-        <tr>
-            <td>499</td>
-            <td>6</td>
-            <td>5</td>
-            <td>-</td>
-        </tr>
-    </tbody>
-</table>
-          </CardContent>
-          </Card>
+        <ParticipationFeeBanner />
         <Card className="mx-auto w-4/5 max-w-xl mt-2 mb-2 text-left">
           <CardHeader>
             <CardTitle>For all your queries, feel free to contact:</CardTitle>
@@ -350,15 +288,15 @@ const RegistrationForm = () => {
                            </Avatar>
                            <div>
                              <p className="text-sm font-medium leading-none">
-                               Reshav Kumar Tiwari
+                              Nilesh Thakur
                              </p>
                              <a
-                               href="https://wa.me/917909023293?text=Hello!%20I%20have%20some%20Query%20related%20to%20Registration."
+                               href="https://wa.me/918092573121?text=Hello!%20I%20have%20some%20Query%20related%20to%20Registration."
                                target="_blank"
                                rel="noopener noreferrer"
                                className="text-sm text-blue-800"
                              >
-                               +917002801036
+                               +918092573121
                              </a>
                            </div>
                          </div>
@@ -371,15 +309,15 @@ const RegistrationForm = () => {
                            </Avatar>
                            <div>
                              <p className="text-sm font-medium leading-none">
-                               Alok Raj
+                               Madhav Kumar
                              </p>
                              <a
-                               href="https://wa.me/917250338513?text=Hello!%20I%20have%20some%20Query%20related%20to%20Registration."
+                               href="https://wa.me/917856983782?text=Hello!%20I%20have%20some%20Query%20related%20to%20Registration."
                                target="_blank"
                                rel="noopener noreferrer"
                                className="text-sm text-blue-800"
                              >
-                               +917250338513
+                               +917856983782
                              </a>
                            </div>
                          </div>
@@ -392,7 +330,7 @@ const RegistrationForm = () => {
                            </Avatar>
                            <div className="gap-1">
                              <p className="text-sm font-medium leading-none">
-                               Shambhu Kumar
+                               Shivam Kumar Singh
                              </p>
                              <a
                                href="https://wa.me/917070407423?text=Hello!%20I%20have%20some%20Query%20related%20to%20Registration."
@@ -400,33 +338,11 @@ const RegistrationForm = () => {
                                rel="noopener noreferrer"
                                className="text-sm text-blue-800"
                              >
-                               +917070407423
+                                +918271733575
                              </a>
                            </div>
                          </div>
                        </div>
-                        <div className="flex items-center justify-between space-x-4">
-                         <div className="flex items-center space-x-4">
-                           <Avatar>
-                             <AvatarImage src="avatar_02.png" />
-                             <AvatarFallback>KG</AvatarFallback>
-                           </Avatar>
-                           <div>
-                             <p className="text-sm font-medium leading-none">
-                               Rishav Anand
-                             </p>
-                             <a
-                               href="https://wa.me/917909023293?text=Hello!%20I%20have%20some%20Query%20related%20to%20Registration."
-                               target="_blank"
-                               rel="noopener noreferrer"
-                               className="text-sm text-blue-800"
-                             >
-                               +917909023293
-                             </a>
-                       </div>
-                  </div>
-            </div>
-
           </CardContent>
         </Card>
         <Card className="mx-auto w-4/5 max-w-xl mb-8 text-left">

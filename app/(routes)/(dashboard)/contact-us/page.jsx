@@ -54,23 +54,23 @@ const MOCK_EVENTS = [
 const GENERAL_COORDINATORS = [
   {
     id: 1,
-    name: "Kshitiz",
+    name: "Nilesh",
     role: "Senior Coordinator",
-    phone: "+91 7493904784",
-    avatar: "https://res.cloudinary.com/drk4zzoh1/image/upload/v1765535531/kshitiz_ww3h9z.jpg"
+    phone: "+91 8092 573121",
+    avatar: "https://res.cloudinary.com/dc21rx5fi/image/upload/v1795986315/vecteezy_man-empty-avatar-vector-photo-placeholder-for-social_36594092_y0xpdt.jpg"
   },
   {
     id: 2,
-    name: "Zafar Sadique",
-    role: "Coordinator",
-    phone: "+91 62033 18221",
-    avatar: "https://res.cloudinary.com/dc21rx5fi/image/upload/v1765281434/ZafarSadique_-_Zafar_Sadique_1_rp90wl.jpg"
+    name: "Shivam",
+    role: "Senior Coordinator",
+    phone: "+91 8271 733575",
+    avatar: "https://res.cloudinary.com/dc21rx5fi/image/upload/v1795986315/vecteezy_man-empty-avatar-vector-photo-placeholder-for-social_36594092_y0xpdt.jpg"
   },
   {
     id: 3,
-    name: "Madhav Kumar",
-    role: "Coordinator",
-    phone: "+91 78569 83782",
+    name: "Madhav",
+    role: "SeniorCoordinator",
+    phone: "+91 7856 983782",
     avatar: "https://res.cloudinary.com/dc21rx5fi/image/upload/v1765403279/madhav_fnoag6.jpg"
   }
 ];
